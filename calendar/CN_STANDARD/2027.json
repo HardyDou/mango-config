@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "calendarCode": "CN_STANDARD",
+  "year": 2027,
+  "items": [
+    {
+      "date": "2027-01-01",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "元旦",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-01-02",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "元旦",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-01-03",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "元旦",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-01-31",
+      "dayType": "ADJUSTED_WORKDAY",
+      "dayName": "春节调休上班",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-05",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-06",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-07",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-08",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-09",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-10",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-11",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-12",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-13",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "春节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-02-14",
+      "dayType": "ADJUSTED_WORKDAY",
+      "dayName": "春节调休上班",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-04-03",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "清明节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-04-04",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "清明节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-04-05",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "清明节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-05-01",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "劳动节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-05-02",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "劳动节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-05-03",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "劳动节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-05-04",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "劳动节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-05-05",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "劳动节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-05-08",
+      "dayType": "ADJUSTED_WORKDAY",
+      "dayName": "劳动节调休上班",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-06-09",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "端午节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-09-15",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "中秋节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-09-26",
+      "dayType": "ADJUSTED_WORKDAY",
+      "dayName": "国庆节调休上班",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-10-01",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "国庆节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-10-02",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "国庆节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-10-03",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "国庆节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-10-04",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "国庆节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-10-05",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "国庆节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-10-06",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "国庆节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-10-07",
+      "dayType": "LEGAL_HOLIDAY",
+      "dayName": "国庆节",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    },
+    {
+      "date": "2027-10-09",
+      "dayType": "ADJUSTED_WORKDAY",
+      "dayName": "国庆节调休上班",
+      "source": "国务院办公厅",
+      "remark": "国务院办公厅关于2027年部分节假日安排的通知"
+    }
+  ]
+}
